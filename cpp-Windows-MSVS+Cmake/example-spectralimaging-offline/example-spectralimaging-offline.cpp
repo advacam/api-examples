@@ -389,15 +389,6 @@ int main() { // ################################################################
     }
     cout << "\n\n";
 
-
-
-
-#ifdef PATH_TO_API
-#ifndef CHDIRS_toAPI_off
-    if (auto chrc = changeDirToAPI() != 0) return chrc;
-#endif // !CHDIRS_toAPI_off
-#endif // PATH_TO_API
-
     cout << "pxpSiUnloadPixetCore...\n";
     pxpSiUnloadPixetCore();
     cout << "pxpSiUnloadPixetCore: end\n";

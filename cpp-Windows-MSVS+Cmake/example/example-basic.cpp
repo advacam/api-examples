@@ -154,11 +154,6 @@ int main() { // ================================================================
 	rc = pxcMeasureTpx3DataDrivenMode(0, 5, TEST_dir "testDataDriven.t3pa", PXC_TRG_NO);
 	errHandler(rc, "pxcMeasureTpx3DataDrivenMode");
 
-#ifdef PATH_TO_API
-    if (auto chrc = changeDirToAPI() != 0) return chrc;
-    // Here should be #ifndef CHDIRS_back_off... but the same chdir again, doesn't matter.
-#endif // PATH_TO_API
-
     cout << "pxcExit...\n";
     rc = pxcExit();
     cout << "pxcExit: " << rc << " (0 is OK)\n";

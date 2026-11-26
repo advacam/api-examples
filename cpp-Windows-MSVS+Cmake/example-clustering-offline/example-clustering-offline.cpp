@@ -352,15 +352,6 @@ int main() { // ################################################################
     cout << "testIgnoreClusterMaskCounter:" << testIgnoreClusterMaskCounter << endl;
     cout << "lastClusterToa:" << lastClusterToa << " ns\nlastClusterAcqIndex:" << lastClusterAcqIndex << endl;
 
-
-#ifdef PATH_TO_API
-#ifndef CHDIRS_toAPI_off
-#ifndef CHDIRS_back_off
-    if (auto chrc = changeDirToAPI() != 0) return chrc;
-#endif // !CHDIRS_back_off
-#endif // !CHDIRS_toAPI_off
-#endif // PATH_TO_API
-
     cout << "pxpClUnloadPixetCore...\n";
     pxpClUnloadPixetCore();
     cout << "pxpClUnloadPixetCore: done\n";

@@ -412,11 +412,6 @@ int main() { // ================================================================
     rc = pxcSetTimepix3CalibrationEnabled(devIdx, true);
     errHandler(rc, "pxcSetTimepix3CalibrationEnabled-1");
 
-#ifdef PATH_TO_API
-    if (auto chrc = changeDirToAPI() != 0) return chrc;
-    // Here should be #ifndef CHDIRS_back_off... but the same chdir again, doesn't matter.
-#endif // PATH_TO_API
-
     cout << "pxcExit...\n";
     rc = pxcExit();
     errHandler(rc, "pxcExit");
